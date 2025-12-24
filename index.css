@@ -1,0 +1,814 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: white;
+}
+
+.barre-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 45px;
+    background: white;
+    gap: 20px;
+}
+
+.nav-gauche {
+    display: flex;
+    align-items: center;
+}
+
+.nav-centre {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-droite {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-BAE {
+    font-size: 800;
+    color: black;
+    margin-right: 6px;
+    font-size: 20px;
+}
+
+.logo-at {
+    font-weight: 700;
+    color: black;
+    font-size: 20px;
+}
+
+.menu-principal {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.element-menu a {
+    color: rgb(11, 11, 14);
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+.element-menu a:hover {
+    color: rgb(56, 44, 224);
+}
+
+.bouton-cta {
+    display: inline-block;
+    background: rgba(0, 0, 0, 0.973);
+    color: white;
+    padding: 12px 18px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 700;
+    box-shadow: 0 2px 6px rgba(rgb(24, 23, 23), green, blue, alpha);
+
+}
+
+.bouton-cta:hover {
+    transform: translateY(-2px);
+    transition: transform .10s ease;
+}
+
+.contenue {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15x 45px;
+    background: wheat;
+    gap: 500px;
+}
+
+.Presentation-texte {
+    padding: 20px;
+    align-items: self-end;
+    text-decoration: none;
+    display: block;
+    border: 20px 1px solid black;
+    width: 400px;
+
+}
+
+.minuscule {
+    color: rgb(65, 58, 23);
+    margin: 6pxpx;
+    font-size: 20px;
+}
+
+.mot {
+    color: black;
+}
+
+.pres {
+    color: blue;
+}
+
+.info {
+    text-align: justify;
+    color: rgb(109, 57, 22);
+}
+
+.boutons {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding: 50x 45px;
+    gap: 50px;
+}
+
+.btn {
+    display: inline-block;
+    background: rgba(0, 0, 0, 0.973);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.btn-online {
+    display: inline-block;
+    background: white;
+    color: black;
+    padding: 10px 20px;
+    border: 2px solid black;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.image {
+    padding: 20px;
+    align-items: end;
+    text-decoration: none;
+    display: flow-root;
+    border: 20px 1px solid black;
+    width: 400px;
+}
+
+.APropos {
+
+    align-items: center;
+    justify-content: center;
+    padding: 15x 45px;
+    background: rgba(9, 8, 10, 0.952);
+}
+
+.Apropos-texte {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    padding: 10px 400px;
+}
+
+.info-cont {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px 50px;
+    gap: 200px;
+}
+
+.H1 {
+    color: coral;
+}
+
+.H2 {
+    color: coral;
+}
+
+.H3 {
+    color: coral;
+}
+
+.service {
+    align-items: center;
+    justify-content: center;
+    padding: 15x 45px;
+    background: white;
+}
+
+.serv {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    padding: 10px 400px;
+    color: rgb(24, 23, 23);
+}
+
+.p-serv {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    padding: 10px 400px;
+    color: rgb(42, 39, 48);
+}
+
+.desin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15x 45px;
+    background: white;
+    gap: 80px;
+}
+
+.info-servie {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    height: 350px;
+    padding: 15px 45px;
+    color: rgb(24, 23, 23);
+    display: flex;
+    gap: 80px;
+}
+
+.titre2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    background: white;
+    gap: 80px;
+    width: 350px;
+    height: 350px;
+}
+
+.paragraphe {
+    align-items: center;
+    justify-content: baseline;
+    width: 350px;
+    height: 350px;
+    padding: 5px;
+    background: white;
+    gap: 80px;
+}
+
+.realisation {
+    align-items: center;
+    justify-content: center;
+    padding: 15x 45px;
+    background: white
+}
+
+.rea-texte {
+    align-items: center;
+    justify-content: center;
+    padding: 30x 45px;
+    background: rgb(172, 171, 171);
+    width: 1500px;
+}
+
+.rea {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    padding: 10px 400px;
+    color: rgb(24, 23, 23);
+}
+
+.p-rea {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    padding: 2px 150px;
+    color: rgb(35, 35, 36);
+}
+
+.rea-images1 {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    height: 350px;
+    padding: 15px 45px;
+    color: rgb(24, 23, 23);
+    display: flex;
+    gap: 60px;
+}
+
+.rea-images2 {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    height: 350px;
+    padding: 15px 45px;
+    color: rgb(24, 23, 23);
+    display: flex;
+    gap: 60px;
+}
+
+.Competences {
+    align-items: center;
+    justify-content: center;
+    padding: 15x 45px;
+    background: white
+}
+
+.comp {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    padding: 10px 400px;
+    color: rgb(24, 23, 23);
+}
+
+.p-comp {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    padding: 2px 150px;
+    color: rgb(35, 35, 36);
+}
+
+
+.comp-texte {
+    align-items: center;
+    justify-content: center;
+    padding: 30x 45px;
+    background: rgb(172, 171, 171);
+    width: 1500px;
+}
+
+.comp-images {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    padding: 15px 45px;
+    color: rgb(24, 23, 23);
+}
+
+.comp-im1 {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    height: 350px;
+    padding: 15px 45px;
+    color: rgb(24, 23, 23);
+    display: flex;
+    gap: 60px;
+}
+
+.comp-im2 {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    height: 350px;
+    padding: 15px 45px;
+    color: rgb(24, 23, 23);
+    display: flex;
+    gap: 60px;
+}
+
+.temoignage {
+    align-items: center;
+    justify-content: center;
+    padding: 15x 45px;
+    background: white
+}
+
+.tem {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    padding: 10px 400px;
+    color: rgb(24, 23, 23);
+}
+
+.p-tem {
+    text-align: center;
+    justify-content: center;
+    padding: 15x 45px;
+    width: 1500px;
+    padding: 2px 150px;
+    color: rgb(35, 35, 36);
+}
+
+.tem-image+p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15x 45px;
+    background: white;
+    gap: 50px;
+}
+
+.tem-image {
+    font-size: 800;
+    color: black;
+    margin-right: 6px;
+    font-size: 20px;
+}
+
+.tem-span {
+    font-size: 800;
+    color: black;
+    margin-right: 6px;
+    font-size: 20px;
+}
+
+.Formulaire {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    padding: 20px;
+}
+
+.Apropos {
+    align-items: center;
+    justify-content: center;
+    padding: 10px 500px;
+    background: rgba(74, 74, 75, 0.952);
+    color: white;
+    margin: 200;
+    gap: 50px;
+}
+
+.menu-Apropos {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    color: white;
+    text-align: center;
+    font-weight: 1500;
+}
+
+.Re-images {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    color: white;
+    text-align: center;
+}
+
+/* Testimonials */
+.testimonials {
+    background: #efe6fb;
+    padding: 64px 20px 48px;
+    color: #111;
+    position: relative;
+}
+
+/* decorative circle removed */
+
+.testimonials-title {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 800;
+    margin: 8px 0 20px;
+    color: #1b1236;
+}
+
+.testimonials-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+}
+
+.testi-slides {
+    flex: 1;
+    display: block;
+    overflow: hidden;
+}
+
+.testimonial-slide {
+    display: none;
+    padding: 18px 40px;
+    text-align: center;
+}
+
+.testimonial-slide.active {
+    display: block;
+}
+
+.testi-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.quote {
+    font-size: 15px;
+    color: #3b3058;
+    line-height: 1.7;
+    margin-bottom: 18px;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.testi-author {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 12px
+}
+
+.testi-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.testi-name {
+    font-weight: 700;
+    color: #1b1236;
+    font-size: 14px
+}
+
+.testi-role {
+    font-size: 12px;
+    color: #5b4e70;
+}
+
+.testi-arrow {
+    background: transparent;
+    border: 0;
+    font-size: 28px;
+    color: #2b1b5a;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.testi-arrow-left {
+    left: -18px;
+}
+
+.testi-arrow-right {
+    right: -18px;
+}
+
+.testi-arrow:focus {
+    outline: 2px solid rgba(43, 27, 90, 0.15);
+    border-radius: 50%;
+}
+
+/* Contact — add decorative circle and style inputs like sample */
+.contact {
+    background: #fff;
+    color: #111;
+    padding: 64px 20px;
+}
+
+.contact-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+    position: relative;
+}
+
+.contact-deco {
+    position: absolute;
+    left: -36px;
+    top: 60px;
+    width: 120px;
+    height: 120px;
+    background: #ff4b3a;
+    border-radius: 50%;
+}
+
+.contact-info {
+    flex: 1.1;
+    padding-left: 40px;
+}
+
+.contact-info h2 {
+    font-size: 28px;
+    margin: 0 0 12px;
+    color: #111;
+}
+
+.contact-info p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 22px;
+    color: #333;
+}
+
+.contact-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 10px 0;
+}
+
+.contact-list .icon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.social-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.contact-form {
+    flex: .9;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form textarea {
+    border: 1px solid #cfcfcf;
+    padding: 10px 12px;
+    border-radius: 2px;
+    font-size: 14px;
+    color: #222;
+    background: #fff;
+    width: 100%;
+    box-shadow: none;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    height: 120px;
+}
+
+.btn-submit {
+    background: #111;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    font-weight: 700;
+    width: 120px;
+}
+
+.btn-submit:hover {
+    opacity: .95;
+}
+
+.sr-only {
+    position: absolute;
+    left: -9999px;
+}
+
+@media (max-width: 900px) {
+    .testimonials-inner {
+        flex-direction: column;
+    }
+
+    .testimonial-slide {
+        padding: 18px 12px;
+    }
+
+    .testi-arrow {
+        font-size: 22px;
+        position: relative;
+        transform: none;
+        top: auto;
+    }
+
+    .testimonials::before {
+        width: 56px;
+        height: 56px;
+        top: -20px;
+    }
+
+    .contact-inner {
+        flex-direction: column;
+    }
+
+    .contact-deco {
+        left: 10px;
+        top: -20px;
+    }
+}
+
+/* Skills section */
+.skills-container {
+    max-width: 1100px;
+    margin: 28px auto;
+    display: flex;
+    gap: 40px;
+}
+
+.skills-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.skill {
+    display: block;
+}
+
+.skill-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.skill-label {
+    font-weight: 700;
+    color: #111;
+    font-size: 15px;
+}
+
+.skill-value {
+    font-weight: 700;
+    color: #666;
+    font-size: 13px;
+}
+
+.skill-bar {
+    background: #f0f0f2;
+    height: 12px;
+    border-radius: 999px;
+    overflow: hidden;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.skill-progress {
+    height: 100%;
+    background: linear-gradient(90deg, #4b6bff 0%, #6b9bff 40%, #7ad0ff 100%);
+    border-radius: 999px 0 0 999px;
+    transition: width 900ms cubic-bezier(.2, .9, .2, 1);
+}
+
+.skill-value-centered {
+    text-align: center;
+    margin-top: 8px;
+    color: #777;
+    font-size: 13px;
+}
+
+@media (max-width: 900px) {
+    .skills-container {
+        flex-direction: column;
+        gap: 18px;
+        padding: 0 18px;
+    }
+}
